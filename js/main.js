@@ -1,5 +1,6 @@
 const GOOGLE_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbyRFarrvYeDds21r3tMzVW8VDFQG1RCgGQeevU_nkD04_OsIlq5DsYA6SvREZ7draie/exec";
-const WEDUPLOADER_URL = "https://weduploader.com/boda-sandra-dani/fotos-videos-invitados";
+//const WEDUPLOADER_URL = "https://weduploader.com/boda-sandra-dani/fotos-videos-invitados";
+const WEDUPLOADER_URL = "https://www.sabrosura.es/galeria/a9cd82ad";
 
 // Detecta si estamos en una subcarpeta (como /confirmacion-ticket/) para cargar el JSON correctamente
 const isSubpage = Boolean(document.getElementById('ticketWrapper'));
